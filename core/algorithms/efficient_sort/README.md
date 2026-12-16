@@ -107,7 +107,7 @@ EfficientSort
     counts duplicates in a single node
     emits the keys in order with their multiplicity
 
-Finished in 0.00437 seconds (files took 0.04843 seconds to load)
+Finished in 0.00484 seconds (files took 0.06372 seconds to load)
 8 examples, 0 failures
 ```
 
@@ -265,6 +265,8 @@ Finished in 0.00437 seconds (files took 0.04843 seconds to load)
   **EN:** Sorting is not delegated: `src/` calls neither `Array#sort`, `sort_by`, nor any standard-library routine. The suite uses `sort` only to compute expected values in the invariant checks.
 - **ES:** Organización de pruebas: un archivo con tres grupos (`sorting and ownership`, `heap invariants`, `red-black tree invariants`); cada caso usa entradas aisladas con `dup` y el runner agrega todos los grupos.
   **EN:** Test organization: one file with three groups (`sorting and ownership`, `heap invariants`, `red-black tree invariants`); every case uses isolated inputs with `dup` and the runner aggregates all groups.
+- **ES:** Documentación: los enlaces a `docs/` son relativos a la raíz del monorepo (`../../../../docs/…`), donde vive la documentación compartida; el repositorio `ruby` no contiene esa carpeta, así que resuelven en el checkout del monorepo, igual que en el resto de lenguajes.
+  **EN:** Documentation: links to `docs/` are relative to the monorepo root (`../../../../docs/…`), where the shared documentation lives; the `ruby` repository does not contain that folder, so they resolve in the monorepo checkout, as in every other language.
 
 **ES:** Este proyecto también está implementado en otros lenguajes. Explora el repositorio principal para consultar las demás versiones.
 
@@ -278,7 +280,7 @@ Finished in 0.00437 seconds (files took 0.04843 seconds to load)
 - [x] **ES:** Cada desviación del pseudocódigo, representación o ubicación esperada está en _Adaptaciones idiomáticas_. / **EN:** Every deviation from pseudocode, representation, or expected location is in _Idiomatic adaptations_.
 - [x] **ES:** Cada operación con fallo posible y coste real/mutabilidad está en _Indicadores de fallo_ y _Algoritmos y operaciones_. / **EN:** Every fallible operation and actual cost/mutability is in _Failure indicators_ and _Algorithms & Operations_.
 - [x] **ES:** No hay rutas absolutas del autor, credenciales ni salidas inventadas. / **EN:** There are no author absolute paths, credentials, or invented outputs.
-- [x] **ES:** Los enlaces relativos resuelven dentro del monorepo y el documento es bilingüe. / **EN:** Relative links resolve inside the monorepo and the document is bilingual.
+- [x] **ES:** Los enlaces relativos resuelven dentro del repositorio y el documento es bilingüe. / **EN:** Relative links resolve inside the repository and the document is bilingual.
 - [x] **ES:** Ninguna sección repite en bloque lo que ya dice la especificación. / **EN:** No section copies the specification verbatim.
 
 ## 📚 Referencias / References
