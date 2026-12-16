@@ -1,0 +1,4 @@
+--format documentation
+--default-path test
+--pattern "**/*_tests.rb"
+--require spec_helper
